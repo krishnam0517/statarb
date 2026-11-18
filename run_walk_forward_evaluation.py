@@ -1,5 +1,12 @@
+import os
+import sys
 import pandas as pd
-from src.walk_forward import WalkForwardOptimizer
+
+try:
+    from src.walk_forward import WalkForwardOptimizer
+except ImportError:
+    sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+    from src.walk_forward import WalkForwardOptimizer
 
 def evaluate():
     print("Executing Walk-Forward Optimization & Performance Degradation Analysis...")

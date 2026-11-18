@@ -1,13 +1,21 @@
+import os
+import sys
 import pandas as pd
-from src.backtester import Backtester
-from src.risk_manager import RiskManager
-from src.multi_pair_strategy import MultiPairStatArbStrategy
+
+try:
+    from src.backtester import Backtester
+    from src.risk_manager import RiskManager
+    from src.multi_pair_strategy import MultiPairStatArbStrategy
+except ImportError:
+    sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+    from src.backtester import Backtester
+    from src.risk_manager import RiskManager
+    from src.multi_pair_strategy import MultiPairStatArbStrategy
 
 def run_portfolio():
     print("Initializing Multi-Pair Portfolio Backtest...")
     bt = Backtester(initial_capital=100000.0)
     
-    # Define candidate pairs portfolio configuration
     columns = list(bt.data_handler.symbol_data.columns)
     pairs_config = [
         {'ticker_a': columns[0], 'ticker_b': columns[1], 'hedge_ratio': 1.15, 'half_life': 25},
@@ -38,8 +46,6 @@ def run_portfolio():
     print(f"Final Equity:    ${equity_df['equity'].iloc[-1]:,.2f}")
     total_return = ((equity_df['equity'].iloc[-1] - 100000.0) / 100000.0) * 100
     print(f"Total Return:    {total_return:.2f}%")
-    print(f"Peak Equity:     ${equity_df['equity'].max():,.2f}")
-    print(f"Trough Equity:   ${equity_df['equity'].min():,.2f}")
     print("==========================================")
 
 if __name__ == "__main__":

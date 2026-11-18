@@ -1,12 +1,19 @@
+import os
+import sys
 import pandas as pd
-from src.backtester import Backtester
-from src.strategy import PairsTradingStrategy
+
+try:
+    from src.backtester import Backtester
+    from src.strategy import PairsTradingStrategy
+except ImportError:
+    sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+    from src.backtester import Backtester
+    from src.strategy import PairsTradingStrategy
 
 def run_pairs():
     print("Initializing Stat-Arb Pairs Trading Backtest...")
     bt = Backtester(initial_capital=100000.0)
     
-    # Instantiate Pairs Strategy (e.g., KO and PEP, or first two available tickers)
     strategy = PairsTradingStrategy(
         bt.data_handler, 
         bt.events_queue, 

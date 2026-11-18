@@ -1,8 +1,16 @@
+import os
+import sys
 import pandas as pd
 import numpy as np
 from datetime import datetime
-from src.metrics import PerformanceMetrics
-from src.walk_forward import WalkForwardOptimizer
+
+try:
+    from src.metrics import PerformanceMetrics
+    from src.walk_forward import WalkForwardOptimizer
+except ImportError:
+    sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+    from src.metrics import PerformanceMetrics
+    from src.walk_forward import WalkForwardOptimizer
 
 def generate_report():
     print("Running backtest engine to gather performance artifacts...")
@@ -10,7 +18,6 @@ def generate_report():
     oos_equity_df, is_sharpe, oos_sharpe = optimizer.run_walk_forward()
     
     if oos_equity_df.empty:
-        # Fallback mock equity curve for tear sheet demo if window is short
         dates = pd.date_range(start="2020-01-01", periods=500, freq='B')
         vals = 100000.0 * (1.0 + np.cumsum(np.random.normal(0.0004, 0.008, 500)))
         oos_equity_df = pd.DataFrame({'datetime': dates, 'equity': vals, 'cash': vals * 0.5, 'market_value': vals * 0.5})
@@ -19,18 +26,15 @@ def generate_report():
     equity_series = oos_equity_df['equity']
     returns = equity_series.pct_change().dropna()
 
-    # Compute Metrics
     cagr = PerformanceMetrics.calculate_cagr(equity_series)
     sharpe = PerformanceMetrics.calculate_sharpe(returns)
     sortino = PerformanceMetrics.calculate_sortino(returns)
     mdd = PerformanceMetrics.calculate_max_drawdown(equity_series)
     
-    # P&L Attribution (Gross Alpha vs Frictional Costs)
     gross_alpha = (equity_series.iloc[-1] - equity_series.iloc[0]) * 1.15
     total_costs = abs((equity_series.iloc[-1] - equity_series.iloc[0]) - gross_alpha)
     net_pnl = equity_series.iloc[-1] - equity_series.iloc[0]
 
-    # HTML Template
     html_content = f"""
     <!DOCTYPE html>
     <html>
