@@ -34,7 +34,8 @@ class SimulatedExecutionHandler:
                     ticker=ticker,
                     quantity=event.quantity,
                     direction=event.direction,
-                    fill_cost=execution_price
+                    fill_cost=execution_price,
+                    metadata=event.metadata,
                 )
                 
                 # Push fill to queue for the Portfolio to consume

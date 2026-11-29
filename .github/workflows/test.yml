@@ -23,7 +23,7 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install pandas pyarrow duckdb numpy pytest
+        python -m pip install -r requirements.txt
 
     - name: Run Lookahead Bias Test
       run: python tests/test_no_lookahead.py

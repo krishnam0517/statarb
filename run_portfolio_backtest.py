@@ -33,7 +33,8 @@ def run_portfolio():
         bt.data_handler,
         bt.events_queue,
         pairs_config,
-        risk_manager
+        risk_manager,
+        initial_capital=bt.portfolio.initial_capital,
     )
     
     bt.set_strategy(strategy)

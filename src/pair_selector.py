@@ -15,12 +15,30 @@ class PairSelector:
     Executes point-in-time pair selection with clustering, cointegration, 
     multiple testing correction, and half-life/Hurst filters.
     """
-    def __init__(self, parquet_path: str = "data/cleaned_prices.parquet", lookback_days: int = 252):
+    def __init__(
+        self,
+        parquet_path: str = "data/cleaned_prices.parquet",
+        lookback_days: int = 252,
+        fdr_q: float = 0.05,
+        min_half_life_days: float = 1.0,
+        max_half_life_days: float = 60.0,
+        max_hurst: float = 0.5,
+        pca_components: int = 5,
+        cluster_distance_threshold: float = 1.5,
+    ):
         self.price_df = pd.read_parquet(parquet_path)
         self.lookback_days = lookback_days
-        self.clusterer = AssetClusterer()
+        self.fdr_q = fdr_q
+        self.min_half_life_days = min_half_life_days
+        self.max_half_life_days = max_half_life_days
+        self.max_hurst = max_hurst
+        self.clusterer = AssetClusterer(
+            n_components=pca_components,
+            distance_threshold=cluster_distance_threshold,
+        )
         self.coint_tester = CointegrationTester()
         self.fdr_corrector = MultipleTestingCorrector()
+        self.candidate_count = 0
 
     def select_pairs(self, date_str: str, use_clustering: bool = True) -> pd.DataFrame:
         """
@@ -49,6 +67,7 @@ class PairSelector:
                 for j in range(i + 1, len(tickers)):
                     candidate_pairs.append((tickers[i], tickers[j]))
 
+        self.candidate_count = len(candidate_pairs)
         print(f"Step 1: Generated {len(candidate_pairs)} candidate pairs.")
 
         # Step 2: Cointegration testing & raw metrics
@@ -80,7 +99,7 @@ class PairSelector:
 
         # Step 3: Multiple Testing Correction (Benjamini-Hochberg FDR)
         p_values = [r['p_value'] for r in raw_results]
-        accepted_mask = self.fdr_corrector.benjamini_hochberg(p_values, q=0.05)
+        accepted_mask = self.fdr_corrector.benjamini_hochberg(p_values, q=self.fdr_q)
         
         fdr_survivors = [res for res, accepted in zip(raw_results, accepted_mask) if accepted]
         print(f"Step 3: {len(fdr_survivors)} pairs survived Benjamini-Hochberg FDR correction.")
@@ -88,7 +107,10 @@ class PairSelector:
         # Step 4: OU Half-Life & Hurst Filters (0 < Half-life < 60 days, Hurst < 0.5)
         final_pairs = []
         for res in fdr_survivors:
-            if 1.0 <= res['half_life'] <= 60.0 and res['hurst'] < 0.5:
+            if (
+                self.min_half_life_days <= res['half_life'] <= self.max_half_life_days
+                and res['hurst'] < self.max_hurst
+            ):
                 final_pairs.append(res)
 
         print(f"Step 4: {len(final_pairs)} pairs passed Half-Life & Hurst filters.")

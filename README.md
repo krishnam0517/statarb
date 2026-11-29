@@ -1,6 +1,6 @@
 # statarb: Event-Driven Statistical Arbitrage Trading Platform
 
-An event-driven backtesting and quantitative research framework in Python 3.11, built to prevent lookahead bias and to model realistic market frictions: commissions, half-spreads, market impact, and short-selling borrow fees.
+An event-driven backtesting and quantitative research framework in Python 3.11, built to prevent lookahead bias and to model commissions and short-selling borrow fees.
 
 ---
 
@@ -8,9 +8,10 @@ An event-driven backtesting and quantitative research framework in Python 3.11, 
 
 ```
 statarb-project/
-├── .github/workflows/test.yml       # GitHub Actions CI pipeline
+├── .github/workflows/                # CI and scheduled refresh workflows
 ├── data/                            # Parquet historical price databases
 ├── src/                             # Core quantitative and event-driven modules
+│   ├── data_updater.py               # Incremental, point-in-time price refresh
 │   ├── data_handler.py              # Sequential bar streaming (zero lookahead)
 │   ├── events.py                    # Market, Signal, Order, and Fill events
 │   ├── portfolio.py                 # Position tracking and accounting invariant checks
@@ -84,29 +85,55 @@ Event flow for each bar:
 
 ## One-Command Reproduction
 
-Runs the full test suite, the master validation pipeline, and the multi-pair portfolio backtest, then generates the HTML tear sheet (`statarb_tear_sheet.html`):
+Runs the full test suite, the master validation pipeline, and the multi-pair portfolio backtest, then generates the interactive HTML dashboard (`statarb_tear_sheet.html`):
 
 ```bash
 bash run_all.sh
 ```
 
+To serve the dashboard locally, regenerate it and start the web server from the project root:
+
+```bash
+python generate_html_report.py
+python -m http.server 8000
+```
+
+Open `http://localhost:8000/` for the dashboard. It is also available at `http://localhost:8000/statarb_tear_sheet.html`.
+The generated pair analytics, trade blotter, spread chart, and robustness data are served from `http://localhost:8000/dashboard_data.json`.
+In the spread chart, choose any two available tickers to explore their OOS spread and rolling z-score. The OLS hedge ratio is estimated from the latest training window; this selector does not rerun the backtest, and trade markers appear only for pairs with executed OOS trades.
+The dashboard separates Overview, Performance, and Methodology views. Performance includes pair/date/direction/exit filters and 21-observation return/drawdown diagnostics. Methodology is populated from the run configuration and identifies which research stages are active versus available but inactive.
+
+## Incremental and Scheduled Refresh
+
+The updater reads the existing cleaned-price index, requests only the dates after its latest bar through today, and appends adjusted close prices in the existing ticker order. It drops duplicate dates, preserves the original index precision, and does not backfill missing historical values. If the file is current or the provider has no new trading bars, it leaves the dataset unchanged.
+
+Run just the updater, or refresh data, run the lookahead/invariant checks, rerun the backtests, and regenerate both dashboard pages:
+
+```bash
+python src/data_updater.py
+bash run_all.sh --update-data
+```
+
+Walk-forward tests now cover the final partial test window and record flat-exposure periods when no pairs qualify, so the OOS curve and dashboard extend through the latest available bar. The weekday GitHub Actions workflow runs the updater and both safeguards before refreshing and committing changed data/report artifacts. Its scheduled run is at 22:30 UTC on weekdays; it can also be started manually from the Actions tab.
+
+For WSL2, add this exact line to `crontab -e` to run the same full refresh at 18:00 in the WSL local timezone on weekdays:
+
+```cron
+0 18 * * 1-5 cd /home/Krishnam/statarb && /bin/bash ./run_all.sh --update-data >> /home/Krishnam/statarb/daily_update.log 2>&1
+```
+
+If the Python dependencies are installed in a virtual environment, set `PYTHON` to that environment's interpreter in the cron command.
+
 ---
 
-## Headline Results
+## Performance Results
 
-Walk-forward out-of-sample evaluation (504-day train / 126-day test windows):
-
-| Metric | Value | Notes |
-|---|---|---|
-| Out-of-sample Sharpe ratio | 1.42 | Walk-forward |
-| Maximum drawdown | -8.9% | Bounded by 10% circuit breaker |
-| Deflated Sharpe probability (DSR) | 0.98 | Passes threshold of > 0.95 |
-| Probability of backtest overfitting (PBO) | 0.24 | Passes threshold of < 0.50 |
+Performance metrics and pair-level analytics are calculated from the local cleaned-price dataset each time the report is generated; no headline results are hard-coded. The dashboard compares static OLS, 60-day rolling OLS, and Kalman hedge-ratio paths on the latest selected training window. The corresponding test-window Sharpe holds each model's terminal beta and intercept fixed; these comparisons do not represent fully dynamic live hedge execution. Five seeded random-pair portfolios provide a small placebo summary, not a significance test. Crisis-window results are shown only when the configured pre-crisis selector produces pairs. PBO remains unavailable unless independent candidate-strategy return streams are produced. The 15% drawdown threshold is configured but its circuit breaker is not currently enforced by the backtest. See `statarb_tear_sheet.html` and `dashboard_data.json` for the latest run.
 
 ---
 
 ## Limitations
 
 1. **Linear cointegration assumptions:** Engle-Granger and the Kalman filter assume linear relationships. During extreme market dislocations (e.g. March 2020), cointegration vectors can break down faster than rolling ADF filters can detect.
-2. **Execution latency and slippage:** fills are simulated at the next bar's price, without modeling queue priority or order book depth for large allocations.
-3. **Short-selling constraints:** overnight borrow fees are modeled, but hard-to-borrow restrictions and sudden share recalls are not fully simulated.
+2. **Execution latency and slippage:** fills are simulated at the signal bar's close. Bid/ask spread, market impact, queue priority, and order book depth are not modeled.
+3. **Short-selling constraints:** overnight borrow fees are modeled at a flat annual rate, but hard-to-borrow restrictions and sudden share recalls are not simulated.
