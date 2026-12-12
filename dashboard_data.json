@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 11:48",
+  "generated_at": "2026-12-12 11:58",
   "equity": [
     {
       "date": "2018-10-29",
@@ -12240,6 +12240,12 @@
       "equity": 99827.70696779853,
       "cash": 99827.70696779853,
       "market_value": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "equity": 99827.70696779853,
+      "cash": 99827.70696779853,
+      "market_value": 0.0
     }
   ],
   "selected_pairs": [
@@ -12250,7 +12256,7 @@
       "hedge_ratio": 2.402323347515693,
       "hedge_ratio_method": "OLS",
       "half_life": 8.172711426940692,
-      "hurst": 0.4694284655414217,
+      "hurst": 0.4694284655414216,
       "total_trades": 1,
       "win_rate": 0.0,
       "net_pnl": -172.29303220147955
@@ -12289,7 +12295,7 @@
       "hedge_ratio": 2.402323347515693,
       "hedge_ratio_method": "OLS",
       "half_life": 8.172711426940692,
-      "hurst": 0.4694284655414217,
+      "hurst": 0.4694284655414216,
       "total_trades": 1,
       "win_rate": 0.0,
       "net_pnl": -172.29303220147955,
@@ -21154,6 +21160,10 @@
       {
         "date": "2026-12-10",
         "price": 249.88999938964844
+      },
+      {
+        "date": "2026-12-11",
+        "price": 252.38999938964844
       }
     ],
     "MA": [
@@ -29316,6 +29326,10 @@
       {
         "date": "2026-12-10",
         "price": 663.3400268554688
+      },
+      {
+        "date": "2026-12-11",
+        "price": 661.3300170898438
       }
     ],
     "IBM": [
@@ -37478,6 +37492,10 @@
       {
         "date": "2026-12-10",
         "price": 278.3800048828125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 275.29998779296875
       }
     ],
     "UPS": [
@@ -45640,6 +45658,10 @@
       {
         "date": "2026-12-10",
         "price": 109.2300033569336
+      },
+      {
+        "date": "2026-12-11",
+        "price": 109.62999725341797
       }
     ],
     "PM": [
@@ -53802,6 +53824,10 @@
       {
         "date": "2026-12-10",
         "price": 181.91000366210938
+      },
+      {
+        "date": "2026-12-11",
+        "price": 179.4600067138672
       }
     ],
     "GOOGL": [
@@ -61964,6 +61990,10 @@
       {
         "date": "2026-12-10",
         "price": 271.9800109863281
+      },
+      {
+        "date": "2026-12-11",
+        "price": 268.8500061035156
       }
     ],
     "ORCL": [
@@ -70126,6 +70156,10 @@
       {
         "date": "2026-12-10",
         "price": 96.76000213623047
+      },
+      {
+        "date": "2026-12-11",
+        "price": 97.18000030517578
       }
     ],
     "MRK": [
@@ -78288,6 +78322,10 @@
       {
         "date": "2026-12-10",
         "price": 139.47999572753906
+      },
+      {
+        "date": "2026-12-11",
+        "price": 139.1699981689453
       }
     ],
     "PG": [
@@ -86450,6 +86488,10 @@
       {
         "date": "2026-12-10",
         "price": 173.72999572753906
+      },
+      {
+        "date": "2026-12-11",
+        "price": 173.05999755859375
       }
     ],
     "NKE": [
@@ -94612,6 +94654,10 @@
       {
         "date": "2026-12-10",
         "price": 34.09000015258789
+      },
+      {
+        "date": "2026-12-11",
+        "price": 34.15999984741211
       }
     ],
     "CAT": [
@@ -102774,6 +102820,10 @@
       {
         "date": "2026-12-10",
         "price": 530.2000122070312
+      },
+      {
+        "date": "2026-12-11",
+        "price": 530.0
       }
     ],
     "DHR": [
@@ -110936,6 +110986,10 @@
       {
         "date": "2026-12-10",
         "price": 222.14999389648438
+      },
+      {
+        "date": "2026-12-11",
+        "price": 222.3699951171875
       }
     ],
     "PEP": [
@@ -119098,6 +119152,10 @@
       {
         "date": "2026-12-10",
         "price": 134.1699981689453
+      },
+      {
+        "date": "2026-12-11",
+        "price": 133.97000122070312
       }
     ],
     "CSCO": [
@@ -127260,6 +127318,10 @@
       {
         "date": "2026-12-10",
         "price": 116.08000183105469
+      },
+      {
+        "date": "2026-12-11",
+        "price": 117.58000183105469
       }
     ],
     "ACN": [
@@ -135422,6 +135484,10 @@
       {
         "date": "2026-12-10",
         "price": 240.0500030517578
+      },
+      {
+        "date": "2026-12-11",
+        "price": 238.92999267578125
       }
     ],
     "KO": [
@@ -143584,6 +143650,10 @@
       {
         "date": "2026-12-10",
         "price": 95.18000030517578
+      },
+      {
+        "date": "2026-12-11",
+        "price": 94.18000030517578
       }
     ],
     "QCOM": [
@@ -151746,6 +151816,10 @@
       {
         "date": "2026-12-10",
         "price": 151.9600067138672
+      },
+      {
+        "date": "2026-12-11",
+        "price": 155.64999389648438
       }
     ],
     "META": [
@@ -159908,6 +159982,10 @@
       {
         "date": "2026-12-10",
         "price": 649.3400268554688
+      },
+      {
+        "date": "2026-12-11",
+        "price": 687.3400268554688
       }
     ],
     "NFLX": [
@@ -168070,6 +168148,10 @@
       {
         "date": "2026-12-10",
         "price": 59.9900016784668
+      },
+      {
+        "date": "2026-12-11",
+        "price": 61.88999938964844
       }
     ],
     "COST": [
@@ -176232,6 +176314,10 @@
       {
         "date": "2026-12-10",
         "price": 1066.3199462890625
+      },
+      {
+        "date": "2026-12-11",
+        "price": 1048.8800048828125
       }
     ],
     "XOM": [
@@ -184394,6 +184480,10 @@
       {
         "date": "2026-12-10",
         "price": 161.00999450683594
+      },
+      {
+        "date": "2026-12-11",
+        "price": 152.5399932861328
       }
     ],
     "CVX": [
@@ -192556,6 +192646,10 @@
       {
         "date": "2026-12-10",
         "price": 210.0800018310547
+      },
+      {
+        "date": "2026-12-11",
+        "price": 198.47000122070312
       }
     ],
     "ADBE": [
@@ -200718,6 +200812,10 @@
       {
         "date": "2026-12-10",
         "price": 204.02000427246094
+      },
+      {
+        "date": "2026-12-11",
+        "price": 207.88999938964844
       }
     ],
     "V": [
@@ -208880,6 +208978,10 @@
       {
         "date": "2026-12-10",
         "price": 430.510009765625
+      },
+      {
+        "date": "2026-12-11",
+        "price": 429.3999938964844
       }
     ],
     "AXP": [
@@ -217042,6 +217144,10 @@
       {
         "date": "2026-12-10",
         "price": 302.17999267578125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 300.5199890136719
       }
     ],
     "JPM": [
@@ -225204,6 +225310,10 @@
       {
         "date": "2026-12-10",
         "price": 303.17999267578125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 302.8999938964844
       }
     ],
     "LIN": [
@@ -233366,6 +233476,10 @@
       {
         "date": "2026-12-10",
         "price": 507.9800109863281
+      },
+      {
+        "date": "2026-12-11",
+        "price": 504.55999755859375
       }
     ],
     "SPGI": [
@@ -241528,6 +241642,10 @@
       {
         "date": "2026-12-10",
         "price": 460.6099853515625
+      },
+      {
+        "date": "2026-12-11",
+        "price": 459.8900146484375
       }
     ],
     "ABT": [
@@ -249690,6 +249808,10 @@
       {
         "date": "2026-12-10",
         "price": 103.18000030517578
+      },
+      {
+        "date": "2026-12-11",
+        "price": 104.0999984741211
       }
     ],
     "TMO": [
@@ -257852,6 +257974,10 @@
       {
         "date": "2026-12-10",
         "price": 673.8800048828125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 671.3400268554688
       }
     ],
     "INTC": [
@@ -266014,6 +266140,10 @@
       {
         "date": "2026-12-10",
         "price": 53.279998779296875
+      },
+      {
+        "date": "2026-12-11",
+        "price": 54.650001525878906
       }
     ],
     "GE": [
@@ -274176,6 +274306,10 @@
       {
         "date": "2026-12-10",
         "price": 335.0
+      },
+      {
+        "date": "2026-12-11",
+        "price": 346.19000244140625
       }
     ],
     "AMGN": [
@@ -282338,6 +282472,10 @@
       {
         "date": "2026-12-10",
         "price": 471.6700134277344
+      },
+      {
+        "date": "2026-12-11",
+        "price": 472.32000732421875
       }
     ],
     "TXN": [
@@ -290500,6 +290638,10 @@
       {
         "date": "2026-12-10",
         "price": 269.7900085449219
+      },
+      {
+        "date": "2026-12-11",
+        "price": 275.8500061035156
       }
     ],
     "AMD": [
@@ -298662,6 +298804,10 @@
       {
         "date": "2026-12-10",
         "price": 407.45001220703125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 420.2799987792969
       }
     ],
     "DIS": [
@@ -306824,6 +306970,10 @@
       {
         "date": "2026-12-10",
         "price": 132.41000366210938
+      },
+      {
+        "date": "2026-12-11",
+        "price": 131.6999969482422
       }
     ],
     "MSFT": [
@@ -314986,6 +315136,10 @@
       {
         "date": "2026-12-10",
         "price": 441.6000061035156
+      },
+      {
+        "date": "2026-12-11",
+        "price": 439.9100036621094
       }
     ],
     "BRK-B": [
@@ -323148,6 +323302,10 @@
       {
         "date": "2026-12-10",
         "price": 563.5499877929688
+      },
+      {
+        "date": "2026-12-11",
+        "price": 560.719970703125
       }
     ],
     "BA": [
@@ -331310,6 +331468,10 @@
       {
         "date": "2026-12-10",
         "price": 158.0399932861328
+      },
+      {
+        "date": "2026-12-11",
+        "price": 159.8699951171875
       }
     ],
     "NVDA": [
@@ -339472,6 +339634,10 @@
       {
         "date": "2026-12-10",
         "price": 125.56999969482422
+      },
+      {
+        "date": "2026-12-11",
+        "price": 127.52999877929688
       }
     ],
     "AAPL": [
@@ -347634,6 +347800,10 @@
       {
         "date": "2026-12-10",
         "price": 341.42999267578125
+      },
+      {
+        "date": "2026-12-11",
+        "price": 338.6499938964844
       }
     ],
     "JNJ": [
@@ -355796,6 +355966,10 @@
       {
         "date": "2026-12-10",
         "price": 257.19000244140625
+      },
+      {
+        "date": "2026-12-11",
+        "price": 258.4800109863281
       }
     ],
     "HON": [
@@ -363958,6 +364132,10 @@
       {
         "date": "2026-12-10",
         "price": 227.16000366210938
+      },
+      {
+        "date": "2026-12-11",
+        "price": 227.75999450683594
       }
     ],
     "MCD": [
@@ -372120,6 +372298,10 @@
       {
         "date": "2026-12-10",
         "price": 283.32000732421875
+      },
+      {
+        "date": "2026-12-11",
+        "price": 283.7799987792969
       }
     ],
     "ABBV": [
@@ -380282,6 +380464,10 @@
       {
         "date": "2026-12-10",
         "price": 293.0400085449219
+      },
+      {
+        "date": "2026-12-11",
+        "price": 290.7799987792969
       }
     ],
     "BAC": [
@@ -388444,6 +388630,10 @@
       {
         "date": "2026-12-10",
         "price": 45.31999969482422
+      },
+      {
+        "date": "2026-12-11",
+        "price": 45.33000183105469
       }
     ],
     "WMT": [
@@ -396606,6 +396796,10 @@
       {
         "date": "2026-12-10",
         "price": 124.62000274658203
+      },
+      {
+        "date": "2026-12-11",
+        "price": 124.16999816894531
       }
     ],
     "PFE": [
@@ -404768,6 +404962,10 @@
       {
         "date": "2026-12-10",
         "price": 28.049999237060547
+      },
+      {
+        "date": "2026-12-11",
+        "price": 27.81999969482422
       }
     ],
     "UNH": [
@@ -412930,6 +413128,10 @@
       {
         "date": "2026-12-10",
         "price": 346.0199890136719
+      },
+      {
+        "date": "2026-12-11",
+        "price": 341.69000244140625
       }
     ],
     "HD": [
@@ -421092,6 +421294,10 @@
       {
         "date": "2026-12-10",
         "price": 345.1499938964844
+      },
+      {
+        "date": "2026-12-11",
+        "price": 346.0199890136719
       }
     ]
   },
@@ -421235,9 +421441,9 @@
       "pair_id": "AAPL_DHR",
       "ticker_a": "AAPL",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.564902182878369,
+      "hedge_ratio": 0.5649021828783691,
       "hedge_ratio_method": "OLS",
-      "half_life": 24.678088590288002,
+      "half_life": 24.678088590288013,
       "z_window": 49
     },
     {
@@ -421658,18 +421864,18 @@
       "pair_id": "ABBV_CVX",
       "ticker_a": "ABBV",
       "ticker_b": "CVX",
-      "hedge_ratio": 0.5132838383110363,
+      "hedge_ratio": 0.5132838383110364,
       "hedge_ratio_method": "OLS",
-      "half_life": 59.371771139587615,
+      "half_life": 59.37177113958761,
       "z_window": 100
     },
     {
       "pair_id": "ABBV_DHR",
       "ticker_a": "ABBV",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.2167334494410688,
+      "hedge_ratio": 0.21673344944106882,
       "hedge_ratio_method": "OLS",
-      "half_life": 31.395343548712873,
+      "half_life": 31.395343548712898,
       "z_window": 62
     },
     {
@@ -422045,9 +422251,9 @@
       "pair_id": "ABT_BRK-B",
       "ticker_a": "ABT",
       "ticker_b": "BRK-B",
-      "hedge_ratio": 0.30633064095962986,
+      "hedge_ratio": 0.3063306409596298,
       "hedge_ratio_method": "OLS",
-      "half_life": 44.674010237286865,
+      "half_life": 44.67401023728688,
       "z_window": 89
     },
     {
@@ -422090,9 +422296,9 @@
       "pair_id": "ABT_DHR",
       "ticker_a": "ABT",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.27637634849795667,
+      "hedge_ratio": 0.2763763484979567,
       "hedge_ratio_method": "OLS",
-      "half_life": 25.252366686726766,
+      "half_life": 25.25236668672674,
       "z_window": 50
     },
     {
@@ -422909,9 +423115,9 @@
       "pair_id": "ADBE_DHR",
       "ticker_a": "ADBE",
       "ticker_b": "DHR",
-      "hedge_ratio": 2.0748929953010338,
+      "hedge_ratio": 2.074892995301034,
       "hedge_ratio_method": "OLS",
-      "half_life": 13.886080140660747,
+      "half_life": 13.886080140660749,
       "z_window": 27
     },
     {
@@ -422963,18 +423169,18 @@
       "pair_id": "ADBE_IBM",
       "ticker_a": "ADBE",
       "ticker_b": "IBM",
-      "hedge_ratio": 5.962079607973796,
+      "hedge_ratio": 5.962079607973795,
       "hedge_ratio_method": "OLS",
-      "half_life": 64.0200922554784,
+      "half_life": 64.02009225547836,
       "z_window": 100
     },
     {
       "pair_id": "ADBE_INTC",
       "ticker_a": "ADBE",
       "ticker_b": "INTC",
-      "hedge_ratio": -3.183916197845931,
+      "hedge_ratio": -3.183916197845928,
       "hedge_ratio_method": "OLS",
-      "half_life": 83.10711625569333,
+      "half_life": 83.10711625569346,
       "z_window": 100
     },
     {
@@ -423260,9 +423466,9 @@
       "pair_id": "AMD_BRK-B",
       "ticker_a": "AMD",
       "ticker_b": "BRK-B",
-      "hedge_ratio": 0.41530409575256094,
+      "hedge_ratio": 0.41530409575256083,
       "hedge_ratio_method": "OLS",
-      "half_life": 55.643066492894555,
+      "half_life": 55.64306649289455,
       "z_window": 100
     },
     {
@@ -423305,7 +423511,7 @@
       "pair_id": "AMD_DHR",
       "ticker_a": "AMD",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.429586264994673,
+      "hedge_ratio": 0.42958626499467306,
       "hedge_ratio_method": "OLS",
       "half_life": 21.852368445516927,
       "z_window": 43
@@ -423674,9 +423880,9 @@
       "pair_id": "AMGN_CSCO",
       "ticker_a": "AMGN",
       "ticker_b": "CSCO",
-      "hedge_ratio": 0.6600346107647026,
+      "hedge_ratio": 0.6600346107647028,
       "hedge_ratio_method": "OLS",
-      "half_life": 19.10490059374466,
+      "half_life": 19.104900593744677,
       "z_window": 38
     },
     {
@@ -423692,7 +423898,7 @@
       "pair_id": "AMGN_DHR",
       "ticker_a": "AMGN",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.08717668383543602,
+      "hedge_ratio": 0.08717668383543613,
       "hedge_ratio_method": "OLS",
       "half_life": 18.0686686115088,
       "z_window": 36
@@ -423728,9 +423934,9 @@
       "pair_id": "AMGN_HD",
       "ticker_a": "AMGN",
       "ticker_b": "HD",
-      "hedge_ratio": 0.13846318961069945,
+      "hedge_ratio": 0.13846318961069934,
       "hedge_ratio_method": "OLS",
-      "half_life": 18.74944129540718,
+      "half_life": 18.749441295407173,
       "z_window": 37
     },
     {
@@ -423899,18 +424105,18 @@
       "pair_id": "AMGN_PG",
       "ticker_a": "AMGN",
       "ticker_b": "PG",
-      "hedge_ratio": 0.5506453695323829,
+      "hedge_ratio": 0.5506453695323826,
       "hedge_ratio_method": "OLS",
-      "half_life": 20.22405998174852,
+      "half_life": 20.224059981748535,
       "z_window": 40
     },
     {
       "pair_id": "AMGN_PM",
       "ticker_a": "AMGN",
       "ticker_b": "PM",
-      "hedge_ratio": 0.37882351100413547,
+      "hedge_ratio": 0.3788235110041347,
       "hedge_ratio_method": "OLS",
-      "half_life": 18.776488988594863,
+      "half_life": 18.77648898859487,
       "z_window": 37
     },
     {
@@ -424025,9 +424231,9 @@
       "pair_id": "AMZN_BRK-B",
       "ticker_a": "AMZN",
       "ticker_b": "BRK-B",
-      "hedge_ratio": 0.47296450346737423,
+      "hedge_ratio": 0.4729645034673741,
       "hedge_ratio_method": "OLS",
-      "half_life": 69.33965507816633,
+      "half_life": 69.33965507816636,
       "z_window": 100
     },
     {
@@ -424133,9 +424339,9 @@
       "pair_id": "AMZN_INTC",
       "ticker_a": "AMZN",
       "ticker_b": "INTC",
-      "hedge_ratio": -1.1658989738175785,
+      "hedge_ratio": -1.1658989738175796,
       "hedge_ratio_method": "OLS",
-      "half_life": 64.82574312210463,
+      "half_life": 64.82574312210464,
       "z_window": 100
     },
     {
@@ -424151,9 +424357,9 @@
       "pair_id": "AMZN_JPM",
       "ticker_a": "AMZN",
       "ticker_b": "JPM",
-      "hedge_ratio": 0.5273350615086925,
+      "hedge_ratio": 0.5273350615086924,
       "hedge_ratio_method": "OLS",
-      "half_life": 76.97677660898393,
+      "half_life": 76.97677660898394,
       "z_window": 100
     },
     {
@@ -424439,9 +424645,9 @@
       "pair_id": "AXP_DHR",
       "ticker_a": "AXP",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.44653269357907593,
+      "hedge_ratio": 0.446532693579076,
       "hedge_ratio_method": "OLS",
-      "half_life": 45.941256033444255,
+      "half_life": 45.94125603344423,
       "z_window": 91
     },
     {
@@ -424502,7 +424708,7 @@
       "pair_id": "AXP_INTC",
       "ticker_a": "AXP",
       "ticker_b": "INTC",
-      "hedge_ratio": 1.4473622783566846,
+      "hedge_ratio": 1.4473622783566849,
       "hedge_ratio_method": "OLS",
       "half_life": 906.1708056413515,
       "z_window": 100
@@ -424637,9 +424843,9 @@
       "pair_id": "AXP_PFE",
       "ticker_a": "AXP",
       "ticker_b": "PFE",
-      "hedge_ratio": 6.451759220169684,
+      "hedge_ratio": 6.451759220169683,
       "hedge_ratio_method": "OLS",
-      "half_life": 31.286290840790038,
+      "half_life": 31.286290840790045,
       "z_window": 62
     },
     {
@@ -424799,9 +425005,9 @@
       "pair_id": "BA_DHR",
       "ticker_a": "BA",
       "ticker_b": "DHR",
-      "hedge_ratio": -0.18228381994099577,
+      "hedge_ratio": -0.18228381994099555,
       "hedge_ratio_method": "OLS",
-      "half_life": 63.69764870234196,
+      "half_life": 63.69764870234195,
       "z_window": 100
     },
     {
@@ -424997,9 +425203,9 @@
       "pair_id": "BA_PFE",
       "ticker_a": "BA",
       "ticker_b": "PFE",
-      "hedge_ratio": 2.1968541425968477,
+      "hedge_ratio": 2.196854142596849,
       "hedge_ratio_method": "OLS",
-      "half_life": 64.37410568552298,
+      "half_life": 64.37410568552299,
       "z_window": 100
     },
     {
@@ -425078,9 +425284,9 @@
       "pair_id": "BA_V",
       "ticker_a": "BA",
       "ticker_b": "V",
-      "hedge_ratio": 0.39019007164801806,
+      "hedge_ratio": 0.39019007164801833,
       "hedge_ratio_method": "OLS",
-      "half_life": 65.0311735972852,
+      "half_life": 65.03117359728529,
       "z_window": 100
     },
     {
@@ -425438,7 +425644,7 @@
       "pair_id": "BAC_WMT",
       "ticker_a": "BAC",
       "ticker_b": "WMT",
-      "hedge_ratio": 0.7467741713538648,
+      "hedge_ratio": 0.7467741713538649,
       "hedge_ratio_method": "OLS",
       "half_life": 188.82722092399106,
       "z_window": 100
@@ -425492,9 +425698,9 @@
       "pair_id": "BRK-B_DHR",
       "ticker_a": "BRK-B",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.613370052901384,
+      "hedge_ratio": 0.6133700529013841,
       "hedge_ratio_method": "OLS",
-      "half_life": 54.4777234767977,
+      "half_life": 54.477723476797664,
       "z_window": 100
     },
     {
@@ -425744,9 +425950,9 @@
       "pair_id": "BRK-B_TXN",
       "ticker_a": "BRK-B",
       "ticker_b": "TXN",
-      "hedge_ratio": 1.1787500791829024,
+      "hedge_ratio": 1.1787500791829022,
       "hedge_ratio_method": "OLS",
-      "half_life": 36.373411679721876,
+      "half_life": 36.37341167972187,
       "z_window": 72
     },
     {
@@ -425825,9 +426031,9 @@
       "pair_id": "CAT_DHR",
       "ticker_a": "CAT",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.649949720852685,
+      "hedge_ratio": 0.6499497208526851,
       "hedge_ratio_method": "OLS",
-      "half_life": 69.36711778102203,
+      "half_life": 69.36711778102205,
       "z_window": 100
     },
     {
@@ -426014,7 +426220,7 @@
       "pair_id": "CAT_PEP",
       "ticker_a": "CAT",
       "ticker_b": "PEP",
-      "hedge_ratio": 3.1169927101159516,
+      "hedge_ratio": 3.1169927101159525,
       "hedge_ratio_method": "OLS",
       "half_life": 35.02056278240855,
       "z_window": 70
@@ -426095,9 +426301,9 @@
       "pair_id": "CAT_UPS",
       "ticker_a": "CAT",
       "ticker_b": "UPS",
-      "hedge_ratio": 1.0949468530729387,
+      "hedge_ratio": 1.0949468530729385,
       "hedge_ratio_method": "OLS",
-      "half_life": 42.39820489746851,
+      "half_life": 42.39820489746854,
       "z_window": 84
     },
     {
@@ -426149,9 +426355,9 @@
       "pair_id": "COST_DHR",
       "ticker_a": "COST",
       "ticker_b": "DHR",
-      "hedge_ratio": 1.0674854221469665,
+      "hedge_ratio": 1.0674854221469667,
       "hedge_ratio_method": "OLS",
-      "half_life": 18.790561959632505,
+      "half_life": 18.79056195963249,
       "z_window": 37
     },
     {
@@ -426212,9 +426418,9 @@
       "pair_id": "COST_INTC",
       "ticker_a": "COST",
       "ticker_b": "INTC",
-      "hedge_ratio": -2.104414578160087,
+      "hedge_ratio": -2.1044145781600854,
       "hedge_ratio_method": "OLS",
-      "half_life": 210.92423528713468,
+      "half_life": 210.9242352871351,
       "z_window": 100
     },
     {
@@ -426464,9 +426670,9 @@
       "pair_id": "CSCO_DHR",
       "ticker_a": "CSCO",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.08629948129374077,
+      "hedge_ratio": 0.08629948129374078,
       "hedge_ratio_method": "OLS",
-      "half_life": 37.39527958554304,
+      "half_life": 37.39527958554301,
       "z_window": 74
     },
     {
@@ -426599,9 +426805,9 @@
       "pair_id": "CSCO_MRK",
       "ticker_a": "CSCO",
       "ticker_b": "MRK",
-      "hedge_ratio": 0.4170613519141622,
+      "hedge_ratio": 0.41706135191416216,
       "hedge_ratio_method": "OLS",
-      "half_life": 102.85801908896187,
+      "half_life": 102.85801908896184,
       "z_window": 100
     },
     {
@@ -426770,9 +426976,9 @@
       "pair_id": "CVX_DHR",
       "ticker_a": "CVX",
       "ticker_b": "DHR",
-      "hedge_ratio": 0.06150865332909705,
+      "hedge_ratio": 0.061508653329097183,
       "hedge_ratio_method": "OLS",
-      "half_life": 45.22677174418489,
+      "half_life": 45.22677174418487,
       "z_window": 90
     },
     {
@@ -427490,9 +427696,9 @@
       "pair_id": "DIS_MRK",
       "ticker_a": "DIS",
       "ticker_b": "MRK",
-      "hedge_ratio": 1.5557189655118304,
+      "hedge_ratio": 1.5557189655118302,
       "hedge_ratio_method": "OLS",
-      "half_life": 109.07197940253614,
+      "half_life": 109.07197940253616,
       "z_window": 100
     },
     {
@@ -427562,9 +427768,9 @@
       "pair_id": "DIS_PG",
       "ticker_a": "DIS",
       "ticker_b": "PG",
-      "hedge_ratio": 1.9198751851028404,
+      "hedge_ratio": 1.9198751851028406,
       "hedge_ratio_method": "OLS",
-      "half_life": 52.861816701033206,
+      "half_life": 52.86181670103323,
       "z_window": 100
     },
     {
@@ -428039,9 +428245,9 @@
       "pair_id": "GOOGL_MRK",
       "ticker_a": "GOOGL",
       "ticker_b": "MRK",
-      "hedge_ratio": 1.1830739042960292,
+      "hedge_ratio": 1.1830739042960294,
       "hedge_ratio_method": "OLS",
-      "half_life": 696.0282961651845,
+      "half_life": 696.0282961651848,
       "z_window": 100
     },
     {
@@ -428147,9 +428353,9 @@
       "pair_id": "GOOGL_TMO",
       "ticker_a": "GOOGL",
       "ticker_b": "TMO",
-      "hedge_ratio": 0.26388639746064313,
+      "hedge_ratio": 0.2638863974606431,
       "hedge_ratio_method": "OLS",
-      "half_life": 49.32077785413842,
+      "half_life": 49.32077785413845,
       "z_window": 98
     },
     {
@@ -428192,9 +428398,9 @@
       "pair_id": "GOOGL_WMT",
       "ticker_a": "GOOGL",
       "ticker_b": "WMT",
-      "hedge_ratio": 4.898032298052701,
+      "hedge_ratio": 4.898032298052703,
       "hedge_ratio_method": "OLS",
-      "half_life": 69.70635136567336,
+      "half_life": 69.70635136567333,
       "z_window": 100
     },
     {
@@ -428390,9 +428596,9 @@
       "pair_id": "HD_QCOM",
       "ticker_a": "HD",
       "ticker_b": "QCOM",
-      "hedge_ratio": 1.274268735786831,
+      "hedge_ratio": 1.2742687357868312,
       "hedge_ratio_method": "OLS",
-      "half_life": 144.53932238171055,
+      "half_life": 144.53932238171058,
       "z_window": 100
     },
     {
@@ -428669,9 +428875,9 @@
       "pair_id": "HON_TXN",
       "ticker_a": "HON",
       "ticker_b": "TXN",
-      "hedge_ratio": 1.0130439159695108,
+      "hedge_ratio": 1.013043915969511,
       "hedge_ratio_method": "OLS",
-      "half_life": 18.650244136171114,
+      "half_life": 18.65024413617112,
       "z_window": 37
     },
     {
@@ -428894,9 +429100,9 @@
       "pair_id": "IBM_SPGI",
       "ticker_a": "IBM",
       "ticker_b": "SPGI",
-      "hedge_ratio": 0.12162810952292616,
+      "hedge_ratio": 0.12162810952292614,
       "hedge_ratio_method": "OLS",
-      "half_life": 27.431408825334575,
+      "half_life": 27.431408825334547,
       "z_window": 54
     },
     {
@@ -429047,9 +429253,9 @@
       "pair_id": "INTC_NFLX",
       "ticker_a": "INTC",
       "ticker_b": "NFLX",
-      "hedge_ratio": -0.06070325024299049,
+      "hedge_ratio": -0.06070325024299018,
       "hedge_ratio_method": "OLS",
-      "half_life": 16.668689560265335,
+      "half_life": 16.668689560265328,
       "z_window": 33
     },
     {
@@ -429101,9 +429307,9 @@
       "pair_id": "INTC_PG",
       "ticker_a": "INTC",
       "ticker_b": "PG",
-      "hedge_ratio": -0.1437217265130047,
+      "hedge_ratio": -0.14372172651300483,
       "hedge_ratio_method": "OLS",
-      "half_life": 13.612181178815826,
+      "half_life": 13.612181178815812,
       "z_window": 27
     },
     {
@@ -429218,16 +429424,16 @@
       "pair_id": "JNJ_LIN",
       "ticker_a": "JNJ",
       "ticker_b": "LIN",
-      "hedge_ratio": 0.26437533681278896,
+      "hedge_ratio": 0.264375336812789,
       "hedge_ratio_method": "OLS",
-      "half_life": 18.018714758561135,
+      "half_life": 18.01871475856113,
       "z_window": 36
     },
     {
       "pair_id": "JNJ_MA",
       "ticker_a": "JNJ",
       "ticker_b": "MA",
-      "hedge_ratio": 0.2739806753397837,
+      "hedge_ratio": 0.27398067533978365,
       "hedge_ratio_method": "OLS",
       "half_life": 18.92536716457228,
       "z_window": 37
@@ -429254,7 +429460,7 @@
       "pair_id": "JNJ_MRK",
       "ticker_a": "JNJ",
       "ticker_b": "MRK",
-      "hedge_ratio": 0.5450533768988065,
+      "hedge_ratio": 0.545053376898807,
       "hedge_ratio_method": "OLS",
       "half_life": 64.30363714294752,
       "z_window": 100
@@ -429353,9 +429559,9 @@
       "pair_id": "JNJ_SPGI",
       "ticker_a": "JNJ",
       "ticker_b": "SPGI",
-      "hedge_ratio": 0.1910347330407795,
+      "hedge_ratio": 0.19103473304077956,
       "hedge_ratio_method": "OLS",
-      "half_life": 27.19356309075426,
+      "half_life": 27.193563090754314,
       "z_window": 54
     },
     {
@@ -429677,9 +429883,9 @@
       "pair_id": "KO_MRK",
       "ticker_a": "KO",
       "ticker_b": "MRK",
-      "hedge_ratio": 0.5669863115322457,
+      "hedge_ratio": 0.5669863115322458,
       "hedge_ratio_method": "OLS",
-      "half_life": 38.483831426949926,
+      "half_life": 38.48383142694991,
       "z_window": 76
     },
     {
@@ -429893,9 +430099,9 @@
       "pair_id": "LIN_NFLX",
       "ticker_a": "LIN",
       "ticker_b": "NFLX",
-      "hedge_ratio": 3.7298499796618967,
+      "hedge_ratio": 3.729849979661897,
       "hedge_ratio_method": "OLS",
-      "half_life": 33.14210608836974,
+      "half_life": 33.14210608836972,
       "z_window": 66
     },
     {
@@ -429983,9 +430189,9 @@
       "pair_id": "LIN_TMO",
       "ticker_a": "LIN",
       "ticker_b": "TMO",
-      "hedge_ratio": 0.4248992704149859,
+      "hedge_ratio": 0.42489927041498593,
       "hedge_ratio_method": "OLS",
-      "half_life": 26.088100048903325,
+      "half_life": 26.08810004890333,
       "z_window": 52
     },
     {
@@ -430136,9 +430342,9 @@
       "pair_id": "MA_PG",
       "ticker_a": "MA",
       "ticker_b": "PG",
-      "hedge_ratio": 3.05203490948957,
+      "hedge_ratio": 3.0520349094895693,
       "hedge_ratio_method": "OLS",
-      "half_life": 17.285262451944664,
+      "half_life": 17.28526245194465,
       "z_window": 34
     },
     {
@@ -430217,9 +430423,9 @@
       "pair_id": "MA_WMT",
       "ticker_a": "MA",
       "ticker_b": "WMT",
-      "hedge_ratio": 6.657967491326647,
+      "hedge_ratio": 6.657967491326648,
       "hedge_ratio_method": "OLS",
-      "half_life": 20.576348020878267,
+      "half_life": 20.57634802087825,
       "z_window": 41
     },
     {
@@ -430352,9 +430558,9 @@
       "pair_id": "MCD_TMO",
       "ticker_a": "MCD",
       "ticker_b": "TMO",
-      "hedge_ratio": 0.2039938425277154,
+      "hedge_ratio": 0.20399384252771538,
       "hedge_ratio_method": "OLS",
-      "half_life": 19.024583694313662,
+      "half_life": 19.024583694313666,
       "z_window": 38
     },
     {
@@ -430451,9 +430657,9 @@
       "pair_id": "META_NVDA",
       "ticker_a": "META",
       "ticker_b": "NVDA",
-      "hedge_ratio": 10.622862094535819,
+      "hedge_ratio": 10.62286209453582,
       "hedge_ratio_method": "OLS",
-      "half_life": 33.06199962381227,
+      "half_life": 33.06199962381228,
       "z_window": 66
     },
     {
@@ -430739,9 +430945,9 @@
       "pair_id": "MRK_XOM",
       "ticker_a": "MRK",
       "ticker_b": "XOM",
-      "hedge_ratio": 0.14365518352295292,
+      "hedge_ratio": 0.14365518352295256,
       "hedge_ratio_method": "OLS",
-      "half_life": 13.866515127726496,
+      "half_life": 13.8665151277265,
       "z_window": 27
     },
     {
@@ -431243,9 +431449,9 @@
       "pair_id": "NVDA_TMO",
       "ticker_a": "NVDA",
       "ticker_b": "TMO",
-      "hedge_ratio": 0.05607893594050461,
+      "hedge_ratio": 0.0560789359405046,
       "hedge_ratio_method": "OLS",
-      "half_life": 19.173327943278363,
+      "half_life": 19.17332794327836,
       "z_window": 38
     },
     {
@@ -431432,9 +431638,9 @@
       "pair_id": "PEP_PG",
       "ticker_a": "PEP",
       "ticker_b": "PG",
-      "hedge_ratio": 0.809384871636119,
+      "hedge_ratio": 0.8093848716361192,
       "hedge_ratio_method": "OLS",
-      "half_life": 29.25578699506686,
+      "half_life": 29.255786995066888,
       "z_window": 58
     },
     {
@@ -431468,9 +431674,9 @@
       "pair_id": "PEP_TMO",
       "ticker_a": "PEP",
       "ticker_b": "TMO",
-      "hedge_ratio": 0.08737176860737957,
+      "hedge_ratio": 0.08737176860737961,
       "hedge_ratio_method": "OLS",
-      "half_life": 11.948739507269002,
+      "half_life": 11.948739507269012,
       "z_window": 23
     },
     {
@@ -431630,7 +431836,7 @@
       "pair_id": "PG_PM",
       "ticker_a": "PG",
       "ticker_b": "PM",
-      "hedge_ratio": 0.7334026155100725,
+      "hedge_ratio": 0.7334026155100724,
       "hedge_ratio_method": "OLS",
       "half_life": 37.94181144189811,
       "z_window": 75
@@ -431666,9 +431872,9 @@
       "pair_id": "PG_TXN",
       "ticker_a": "PG",
       "ticker_b": "TXN",
-      "hedge_ratio": 0.29026476955735653,
+      "hedge_ratio": 0.2902647695573564,
       "hedge_ratio_method": "OLS",
-      "half_life": 19.259492342493886,
+      "half_life": 19.25949234249388,
       "z_window": 38
     },
     {
@@ -431909,9 +432115,9 @@
       "pair_id": "SPGI_V",
       "ticker_a": "SPGI",
       "ticker_b": "V",
-      "hedge_ratio": 2.232852443886223,
+      "hedge_ratio": 2.2328524438862227,
       "hedge_ratio_method": "OLS",
-      "half_life": 47.03813575167568,
+      "half_life": 47.03813575167576,
       "z_window": 94
     },
     {
@@ -432127,7 +432333,7 @@
       "source": "data/cleaned_prices.parquet",
       "asset_count": 50,
       "start_date": "2016-10-27",
-      "end_date": "2026-12-10"
+      "end_date": "2026-12-11"
     },
     "pair_selection": {
       "lookback_days": 504,
@@ -432198,7 +432404,7 @@
     {
       "method": "Static OLS",
       "beta_volatility_pct": 2.828576869545224e-14,
-      "adf_pvalue": 0.49338742437754995,
+      "adf_pvalue": 0.49338742437754946,
       "sharpe": null,
       "trade_count": 0,
       "pair_count": 1
@@ -432206,15 +432412,15 @@
     {
       "method": "Rolling OLS",
       "beta_volatility_pct": 76.17890050408228,
-      "adf_pvalue": 1.8527088145940126e-05,
+      "adf_pvalue": 1.852708814594041e-05,
       "sharpe": null,
       "trade_count": 0,
       "pair_count": 1
     },
     {
       "method": "Kalman Filter",
-      "beta_volatility_pct": 44.62103489847738,
-      "adf_pvalue": 3.117412617267422e-08,
+      "beta_volatility_pct": 44.62103489847737,
+      "adf_pvalue": 3.117412617269807e-08,
       "sharpe": -1.4557173405831239,
       "trade_count": 1,
       "pair_count": 1
@@ -432250,19 +432456,19 @@
     "start_equity": 100000.0,
     "final_equity": 99827.70696779853,
     "total_return": -0.17229303220147596,
-    "cagr": -0.021299344157854616,
-    "sharpe": -0.35875063662465445,
-    "sortino": -0.011475265145404067,
+    "cagr": -0.02128890952934892,
+    "sharpe": -0.3586626949846363,
+    "sortino": -0.01146964001543083,
     "max_drawdown": -0.17229303220147266,
     "in_sample_sharpe": -0.31526639625543296,
-    "out_of_sample_sharpe": -0.3602556100416782,
+    "out_of_sample_sharpe": -0.36016655727225005,
     "dsr": {
-      "value": 4.800657557782644e-83,
-      "note": "Adjusted for 5055 candidate pair tests across walk-forward windows (conservative proxy); 2039 OOS returns."
+      "value": 5.420961009955294e-83,
+      "note": "Adjusted for 5002 candidate pair tests across walk-forward windows (conservative proxy); 2040 OOS returns."
     },
     "pbo": {
       "value": null,
-      "note": "Not estimable: this run does not export independent candidate-strategy return streams required for CSCV (5055 candidate tests were recorded)."
+      "note": "Not estimable: this run does not export independent candidate-strategy return streams required for CSCV (5002 candidate tests were recorded)."
     },
     "attribution": {
       "gross_pnl": -164.0938415527275,
