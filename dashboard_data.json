@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 16:13",
+  "generated_at": "2026-12-16 09:58",
   "equity": [
     {
       "date": "2018-10-29",
@@ -432875,12 +432875,12 @@
     "in_sample_sharpe": -0.31526639625543296,
     "out_of_sample_sharpe": -0.3599886496732184,
     "dsr": {
-      "value": 6.693512219091715e-83,
-      "note": "Adjusted for 4906 candidate pair tests across walk-forward windows (conservative proxy); 2042 OOS returns."
+      "value": 2.4831628325397056e-83,
+      "note": "Adjusted for 5165 candidate pair tests across walk-forward windows (conservative proxy); 2042 OOS returns."
     },
     "pbo": {
       "value": null,
-      "note": "Not estimable: this run does not export independent candidate-strategy return streams required for CSCV (4906 candidate tests were recorded)."
+      "note": "Not estimable: this run does not export independent candidate-strategy return streams required for CSCV (5165 candidate tests were recorded)."
     },
     "attribution": {
       "gross_pnl": -164.0938415527275,
